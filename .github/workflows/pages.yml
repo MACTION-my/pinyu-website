@@ -25,10 +25,12 @@ jobs:
           cp index.html style.css business-check.js site/
           cp business-check.html site/resources/index.html
           cp course-participants.png site/assets/
-          find site -name '*.html' -exec sed -i 's/>资料库</>/>企业检查</>/g' {} +
+          find site -name '*.html' -exec sed -i 's|>资料库</a>|>企业检查</a>|g' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - uses: actions/deploy-pages@v4
         id: deployment
+
+
 
