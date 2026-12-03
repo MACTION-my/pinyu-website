@@ -20,8 +20,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - run: unzip -q pinyu-website-release.zip -d site
+      - name: Apply updated website files
+        run: |
+          cp index.html style.css business-check.js site/
+          cp business-check.html site/resources/index.html
+          cp course-participants.png site/assets/
+          find site -name '*.html' -exec sed -i 's/>资料库</>/>企业检查</>/g' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - uses: actions/deploy-pages@v4
         id: deployment
+
