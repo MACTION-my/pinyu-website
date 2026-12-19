@@ -34,7 +34,14 @@ jobs:
           cp pinyu-shanghai.jpg pinyu-gold-award.jpg pinyu-group-members.jpg maction-franchise-award.jpg site/assets/
           cp about-pinyu.html site/about/index.html
           cp contact-pinyu.html site/contact/index.html
-          find site -name '*.html' -exec sed -i 's|href="/style.css[^"]*"|href="/style.css?v=motion16"|g; s|src="/site.js[^"]*"|src="/site.js?v=motion16"|g' {} +
+          mkdir -p site/why-pinyu
+          cp why-pinyu.html site/why-pinyu/index.html
+          while IFS= read -r page; do
+            if ! grep -q 'href="/why-pinyu/"' "$page"; then
+              sed -i 's|<a href="/about/"|<a href="/why-pinyu/">为什么选择品誉</a><a href="/about/"|' "$page"
+            fi
+          done < <(find site -name '*.html')
+          find site -name '*.html' -exec sed -i 's|href="/style.css[^"]*"|href="/style.css?v=why19"|g; s|src="/site.js[^"]*"|src="/site.js?v=why19"|g' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
