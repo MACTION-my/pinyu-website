@@ -34,3 +34,9 @@ jobs:
           cp pinyu-shanghai.jpg pinyu-gold-award.jpg pinyu-group-members.jpg maction-franchise-award.jpg site/assets/
           cp about-pinyu.html site/about/index.html
           cp contact-pinyu.html site/contact/index.html
+          find site -name '*.html' -exec sed -i 's|href="/style.css[^"]*"|href="/style.css?v=motion16"|g; s|src="/site.js[^"]*"|src="/site.js?v=motion16"|g' {} +
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
