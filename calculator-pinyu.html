@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hans-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="免费计算漏单、返工损耗和人才流失造成的潜在利润损失，模拟改善成本、每月和全年净利润及利润率。">
+<title>企业利润损失与改善测算器（RM） | 品誉马来西亚</title>
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/pinyu-favicon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="https://www.pinyu.my/calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="品誉咨询马来西亚分部">
+<meta property="og:title" content="企业利润损失与改善测算器（RM） | 品誉马来西亚">
+<meta property="og:description" content="免费计算漏单、返工损耗和人才流失造成的潜在利润损失，模拟改善成本、每月和全年净利润及利润率。">
+<meta property="og:url" content="https://www.pinyu.my/calculator/">
+<meta property="og:image" content="https://www.pinyu.my/assets/pinyu-red-white-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.pinyu.my/#org","name":"品誉咨询马来西亚分部","alternateName":"Pinyu Consulting Malaysia","url":"https://www.pinyu.my/","logo":"https://www.pinyu.my/assets/logo.png","telephone":"+60-12-7194133","contactPoint":{"@type":"ContactPoint","telephone":"+60-12-7194133","contactType":"customer service","availableLanguage":["zh","en"],"areaServed":"MY"},"parentOrganization":{"@type":"Organization","name":"上海品誉企业发展集团有限公司","url":"https://www.pinyu88.com/"}},{"@type":"WebSite","@id":"https://www.pinyu.my/#website","name":"品誉咨询马来西亚分部","url":"https://www.pinyu.my/","publisher":{"@id":"https://www.pinyu.my/#org"}},{"@type":"WebPage","@id":"https://www.pinyu.my/calculator/#page","url":"https://www.pinyu.my/calculator/","name":"企业利润损失与改善测算器（RM）","description":"免费计算漏单、返工损耗和人才流失造成的潜在利润损失，模拟改善成本、每月和全年净利润及利润率。","isPartOf":{"@id":"https://www.pinyu.my/#website"},"inLanguage":"zh-Hans-MY"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.pinyu.my/"},{"@type":"ListItem","position":2,"name":"企业利润损失与改善测算器（RM）","item":"https://www.pinyu.my/calculator/"}]}]}</script>
+<script src="/site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header class="wrap header">
+<a href="/" class="brand" aria-label="品誉马来西亚分部首页"><img src="/assets/logo.png" alt=""><span>马来西亚分部</span></a>
+<button class="mobile-menu" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav" hidden><span></span><span></span><span></span></button><nav id="primary-nav" aria-label="主导航"><a href="/">首页</a><a href="/solutions/">管理方案</a><a href="/courses/">课程</a><a href="/resources/">企业检查</a><a href="/about/">关于品誉</a><a href="/calculator/" class="nav-tool" aria-current="page">经营测算</a><a href="/contact/" class="nav-contact">联络我们</a></nav>
+</header>
+<main id="main">
+<section class="wrap page-lead calc-lead"><p class="label">品誉咨询 · 经营测算</p><h1>公司的利润，<br>从哪里流失？</h1><p class="intro">把漏单、返工和人才流失换算成每月金额，再比较不同改善情境下的净利润和利润率。预填数字仅供演示，可替换成公司的实际数据。</p></section>
+<section class="wrap calculator" aria-label="经营损失与利润测算器">
+<form id="calculator-form" class="calc-form">
+<fieldset><legend>经营现况 <span>每月</span></legend><div class="input-grid">
+<label>营业额（RM）<input name="revenue" type="number" min="1" max="1000000000000" step="any" value="200000" required></label>
+<label>目前净利润（RM）<input name="profit" type="number" min="-1000000000000" max="1000000000000" step="any" value="20000" required></label>
+</div></fieldset>
+<fieldset><legend>可改善的损失 <span>每月</span></legend><div class="input-grid">
+<label>估计漏掉的营业额（RM）<input name="lostSales" type="number" min="0" max="1000000000000" step="any" value="30000" required></label>
+<label>漏单的贡献利润率（%）<input name="contribution" type="number" min="0" max="100" step="any" value="30" required></label>
+<label>返工与损耗成本（RM）<input name="waste" type="number" min="0" max="1000000000000" step="any" value="5000" required></label>
+<label>人员流失与补招成本（RM）<input name="turnover" type="number" min="0" max="1000000000000" step="any" value="3000" required></label>
+</div><p class="field-note">贡献利润率指新增销售扣除直接增加的成本后，可留下的比例。同一笔损失只填一次。</p></fieldset>
+<fieldset><legend>改善情境</legend>
+<div class="presets" role="group" aria-label="预设改善比例"><button type="button" data-rate="15" aria-pressed="false">保守 15%</button><button type="button" data-rate="30" aria-pressed="true">中等 30%</button><button type="button" data-rate="50" aria-pressed="false">积极 50%</button></div>
+<div class="input-grid">
+<label>预计挽回比例（%）<input name="recovery" type="number" min="0" max="100" step="any" value="30" required></label>
+<label>每月改善成本（RM）<input name="investment" type="number" min="0" max="1000000000000" step="any" value="1500" required></label>
+</div><p class="field-note">挽回比例同时用于漏单、返工与人员流失。一次性投入可按预计使用月数分摊。</p></fieldset>
+<div class="calc-controls"><button class="button" type="submit">查看测算结果 <span aria-hidden="true">↗</span></button><button type="reset" class="plain-button">恢复示例</button></div>
+</form>
+<div class="calc-results" id="results" tabindex="-1">
+<p class="calc-kicker">测算结果 <span>单位 MYR</span></p>
+<p class="calc-subtitle">每月潜在利润流失</p><strong class="calc-total" id="loss">—</strong>
+<div class="calc-breakdown"><div><span>漏单贡献利润</span><strong id="sales-loss">—</strong></div><div><span>返工与损耗</span><strong id="waste-loss">—</strong></div><div><span>离职与补招</span><strong id="turnover-loss">—</strong></div></div>
+<dl class="calc-metrics">
+<div><dt>每月净利润变化</dt><dd id="monthly">—</dd></div>
+<div><dt>全年净利润变化</dt><dd id="annual">—</dd></div>
+<div><dt>改善后每月净利润</dt><dd id="projected">—</dd></div>
+<div><dt>改善后净利润率</dt><dd id="margin">—</dd></div>
+</dl><p class="calc-comparison" id="comparison"></p><p class="calc-feedback" id="calc-message" role="status"></p>
+</div></section>
+<section class="wrap faq calc-faq"><h2>结果怎么算？</h2><div>
+<details open><summary>潜在流失和可挽回利润有什么关系？</summary><p>潜在利润流失 = 漏掉的营业额 × 贡献利润率 ＋ 返工与损耗 ＋ 人员流失成本。每月净利润变化 = 潜在利润流失 × 预计挽回比例 − 每月改善成本。</p></details>
+<details><summary>利润率和全年结果怎么算？</summary><p>改善后的收入包含挽回的漏单金额。改善后净利润率 =（当前净利润 ＋ 每月净利润变化）÷ 改善后营业额。全年变化按相同月度情境乘以 12，结果取决于输入的假设。</p></details>
+</div></section>
+<noscript><p class="wrap">请启用 JavaScript 使用互动测算。</p></noscript>
+<script type="module" src="/calculator.js"></script></main>
+<footer class="site-footer"><div class="wrap footer"><span>品誉咨询马来西亚分部 <span class="footer-divider">/</span> MACTION SDN. BHD.</span><div><a href="/contact/">联络我们</a><a href="#top">回到顶部 ↑</a></div></div></footer>
+<a class="wa-float" href="https://wa.me/60127194133?text=%E4%BA%86%E8%A7%A3%E5%93%81%E8%AA%89%E8%AF%BE%E7%A8%8BW" aria-label="WhatsApp 品誉客服 012-7194133"><span class="wa-icon" aria-hidden="true">✆</span><span>WhatsApp 咨询</span></a></body>
+</html>
