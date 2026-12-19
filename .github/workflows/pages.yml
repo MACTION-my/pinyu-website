@@ -22,7 +22,13 @@ jobs:
       - run: unzip -q pinyu-website-release.zip -d site
       - name: Apply updated website files
         run: |
-          cp index.html style.css business-check.js site/
+          cp index.html style.css business-check.js site.js robots.txt sitemap.xml site/
+          cp solutions-pinyu.html site/solutions/index.html
+          cp courses-pinyu.html site/courses/index.html
+          cp calculator-pinyu.html site/calculator/index.html
+          cp role-pinyu.html site/resources/role/index.html
+          cp performance-pinyu.html site/resources/performance/index.html
+          cp rewards-pinyu.html site/resources/rewards/index.html
           cp business-check.html site/resources/index.html
           cp course-participants.png site/assets/
           cp pinyu-shanghai.jpg pinyu-gold-award.jpg pinyu-group-members.jpg maction-franchise-award.jpg site/assets/
@@ -34,4 +40,3 @@ jobs:
           path: site
       - uses: actions/deploy-pages@v4
         id: deployment
-
