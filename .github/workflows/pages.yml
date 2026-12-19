@@ -41,7 +41,7 @@ jobs:
               sed -i 's|<a href="/about/"|<a href="/why-pinyu/">为什么选择品誉</a><a href="/about/"|' "$page"
             fi
           done < <(find site -name '*.html')
-          find site -name '*.html' -exec sed -i 's|href="/style.css[^"]*"|href="/style.css?v=why19"|g; s|src="/site.js[^"]*"|src="/site.js?v=why19"|g' {} +
+          find site -name '*.html' -exec sed -i 's|href="/style.css[^"]*"|href="/style.css?v=cases22"|g; s|src="/site.js[^"]*"|src="/site.js?v=cases22"|g' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
