@@ -26,7 +26,7 @@ if (menu && nav) {
       menu.focus();
     }
   });
-  window.matchMedia('(min-width: 1001px)').addEventListener('change', closeMenu);
+  window.matchMedia('(min-width: 1181px)').addEventListener('change', closeMenu);
 }
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 if (!reducedMotion.matches && 'IntersectionObserver' in window) {
@@ -58,5 +58,5 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
       revealObserver.unobserve(entry.target);
     }
   }, { threshold: 0.08 });
-  document.querySelectorAll('.owner-grid article, .method-grid article, .learning-grid article, .course-case, .participant-wall, .card-copy').forEach(element => revealObserver.observe(element));
+  document.querySelectorAll('.owner-grid article, .method-grid article, .learning-grid article, .course-case, .participant-wall, .card-copy, .why-grid article, .why-case-grid article, .result-grid article').forEach(element => revealObserver.observe(element));
 }
